@@ -236,6 +236,7 @@ b {
 #subtitle {
   bottom: 23vh;
   font: 28px Serif;
+  white-space: pre-line;
 }
 #error {
   white-space: pre-wrap;
