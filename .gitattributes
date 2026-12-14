@@ -5,3 +5,8 @@
 *.jpeg binary
 *.png  binary
 *.mp4  binary
+*.glb  binary
+*.wasm binary
+*.hdr  binary
+*.wav  binary
+*.woff2 binary
